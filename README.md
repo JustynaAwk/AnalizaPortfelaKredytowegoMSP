@@ -1,4 +1,4 @@
-# AnalizaPortfelaKredytowegoMsp
+
 Analiza portfela kredytowego klientów MSP w Power BI
 
 
