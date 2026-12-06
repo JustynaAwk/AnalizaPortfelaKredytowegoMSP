@@ -67,3 +67,12 @@ Projekt portfolio – Power BI | Analiza danych | Raportowanie
 ## Podgląd dashboardu
 ![Dashboard - Analiza portfela kredytowego MSP](dashboard_msp.png)
 
+
+Wnioski biznesowe:
+
+1. Rolnictwo charakteryzuje się najwyższym saldem zadłużenia z opóźnieniem oraz najwyższym średnim saldem przypadającym na jedną opóźnioną umowę
+2. Usługi mają większą liczbę opóźnionych umów niż rolnictwo, mimo niższego łącznego salda zadłużenia z opóźnieniem
+3. Wartość zadłużenia z opóźnieniem jest skoncentrowana w części branż, co może wskazywać na potrzebę pogłębionej analizy ryzyka
+4. Udział aktywnych umów z opóźnieniem wynosi 14,71%, a udział salda z opóźnieniem w całym portfelu wynosi 14,77%
+5. Analiza regionalna pozwala zidentyfikować różnice w liczbie opóźnionych umów i wartości zaległego salda pomiędzy województwami. 
+
