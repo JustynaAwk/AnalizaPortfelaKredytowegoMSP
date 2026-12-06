@@ -63,3 +63,7 @@ Projekt wykorzystuje dane syntetyczne, przygotowane wyłącznie na potrzeby demo
 
 
 Projekt portfolio – Power BI | Analiza danych | Raportowanie
+
+## Podgląd dashboardu
+![Dashboard - Analiza portfela kredytowego MSP](dashboard_msp.png)
+
